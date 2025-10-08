@@ -1,0 +1,49 @@
+.header {
+  background: #ffffff;
+  border-bottom: 1px solid #ececec;
+
+	&__item {
+		display: inline-flex;
+		align-items: center;
+		position: relative;
+	}
+
+	&__list {
+		display: flex;
+		align-items: center;
+	}
+}
+
+.header__nav {
+	display: flex;
+	align-items: center;
+	font-weight: 500;
+	font-size: 14px;
+	line-height: 1.15;
+	letter-spacing: 0.02em;
+}
+
+.header__item--link {
+  padding-top: 32px;
+  padding-bottom: 32px;
+
+  color: var(--title-text-color);
+  text-decoration: none;
+  transition-duration: 250ms;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-property: color;
+
+	&:nth-child(n + 2) {
+		margin-left: 50px;
+	}
+
+	&:hover,
+	&:focus {
+		color: var(--accent-text-color);
+	}
+}
+
+.header__contact--icon {
+  margin-right: 10px;
+  fill: currentColor;
+}

@@ -1,0 +1,56 @@
+:root {
+  --primary-text-color: rgba(20, 10, 10, 0.6);
+  --accent-text-color: #2196f3;
+  --title-text-color: #212121;
+  --paragraph-text-color: #757575;
+  --white-text-color: #fff;
+}
+
+.list {
+  list-style: none;
+}
+
+.curent {
+  color: var(--accent-text-color);
+
+	&::after {
+		position: absolute;
+		left: 0;
+		bottom: 0;
+	
+		content: '';
+		display: block;
+		width: 100%;
+		height: 4px;
+		background-color: #2196F3;
+		border-radius: 2px
+	}
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0px;
+  padding: 0px;
+	ul,
+	ol {
+  	margin: 0px;
+  	padding: 0px;
+}
+	img {
+  	display: block;
+  	margin: 0px;
+  	padding: 0px;
+}
+	section {
+  	padding-top: 94px;
+  	padding-bottom: 94px;
+	}
+}
+
+.js-speaker-form {
+  display: flex;
+}

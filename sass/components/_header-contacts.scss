@@ -1,0 +1,25 @@
+.header__contacts {
+  display: flex;
+  margin-left: auto;
+
+	.header-contact__link {
+		display: flex;
+		align-items: center;
+		padding-top: 20px;
+		padding-bottom: 20px;
+		color: var(--paragraph-text-color);
+		text-decoration: none;
+		transition-duration: 250ms;
+		transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+		transition-property: color;
+	}
+
+	&:hover,
+	&:focus {
+  color: var(--accent-text-color);
+	}
+
+	.header-contact .header__item + .header__item {
+		margin-left: 50px;
+	}
+}
